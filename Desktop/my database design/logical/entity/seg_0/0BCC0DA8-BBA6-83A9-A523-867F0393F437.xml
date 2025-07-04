@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0BCC0DA8-BBA6-83A9-A523-867F0393F437" name="TOKO">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 10:51:11 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>TK</shortName>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_toko" id="A11DFF19-3E7B-731D-DDE2-14BC257A7F59">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 10:51:33 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_toko" id="92B45D10-89C9-4CC7-9CE8-CCE844867A48">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 10:51:55 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="alamat" id="6EB487FC-19D6-2637-F741-D34E9B2563BA">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 11:07:52 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="965FC319-5670-0F38-5661-E6905C6FEB13" name="TOKO PK">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 10:51:51 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A11DFF19-3E7B-731D-DDE2-14BC257A7F59</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="33BA8BD0-A00F-D70E-B5FA-E31A97088C0C" name="DETIL_TRANSAKSI">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 12:01:44 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="qty" id="9401D243-150E-CC18-94CB-AA1004743690">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 12:01:56 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="harga_satuan" id="7F36CB68-5F4C-8542-46B2-326DDBAC743B">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 12:03:07 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="subtotal" id="1106C92F-EFB6-9D98-E9CD-57934B343783">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 12:03:47 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="diskon" id="E78BF0DD-C7DD-0B77-C19E-053A87585DCA">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 12:04:43 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_barang" id="038AAFEE-E7B5-7B1A-8640-54FAA3E0184E">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 12:19:50 UTC</createdTime>
+<generatorID>1C4133A3-9244-947B-6493-E4CDD5A62325</generatorID>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<referedAttribute>A7E580BE-7D01-51CD-863F-4C544BC1C81C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BB115767-B97A-A1D6-DFD6-ADE17C2E7243" name="DETIL_TRANSAKSI PK">
+<createdBy>knmor</createdBy>
+<createdTime>2025-07-04 12:19:50 UTC</createdTime>
+<ownerDesignName>my database design</ownerDesignName>
+<engineerTo>
+<item key="A2114B8B-E685-D995-38CC-2918E6B684D5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>038AAFEE-E7B5-7B1A-8640-54FAA3E0184E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
